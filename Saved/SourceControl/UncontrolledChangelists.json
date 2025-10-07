@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Nitti/Documents/Unreal Projects/GroupProjectAI/Content/AI/BP_AI.uasset",
+				"C:/Users/Nitti/Documents/Unreal Projects/GroupProjectAI/Content/AI/AI.uasset",
+				"C:/Users/Nitti/Documents/Unreal Projects/GroupProjectAI/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/HQ/FTP5V5B7BC9RI00AIGTY2N.uasset",
+				"C:/Users/Nitti/Documents/Unreal Projects/GroupProjectAI/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/TM/FDQ28O0DVROMEJK9E8HR5Q.uasset",
+				"C:/Users/Nitti/Documents/Unreal Projects/GroupProjectAI/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/L2/VHBN6SF42EV5IGHVX6AWSM.uasset"
+			]
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\Nitti\\Documents\\Unreal Projects\\GroupProjectAI\\Intermediate\\Source\\GroupProjectAI.Build.cs",
+		"C:\\Users\\Nitti\\Documents\\Unreal Projects\\GroupProjectAI\\Intermediate\\Source\\GroupProjectAI.Target.cs",
+		"C:\\Users\\Nitti\\Documents\\Unreal Projects\\GroupProjectAI\\Intermediate\\Source\\GroupProjectAIClient.Target.cs",
+		"C:\\Users\\Nitti\\Documents\\Unreal Projects\\GroupProjectAI\\Intermediate\\Source\\GroupProjectAIEditor.Target.cs",
+		"C:\\Users\\Nitti\\Documents\\Unreal Projects\\GroupProjectAI\\Intermediate\\Source\\GroupProjectAIServer.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}
